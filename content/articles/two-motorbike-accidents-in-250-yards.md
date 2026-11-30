@@ -9,9 +9,11 @@ On a short drive along Thepprasit Road one rainy morning, I saw two motorbike ac
 
 ## What I saw
 
-The first one happened just ahead of me. I was two cars back and didn't see the impact. I heard it, then saw an older Thai man flung from his motorbike across the road. It looked like it had happened at a reasonable speed. When he hit the ground he had no helmet on.
+The first one happened just ahead of me. I was two cars back and didn't see the impact. I heard it, then saw an older Thai man thrown across the road. It looked like it had happened at a reasonable speed.
 
-A little further on was a powerful motorbike ridden by a foreigner. He seemed okay, and he was running back to help. I don't know what happened or whose fault it was. I only know what it looked like, and it looked horrific.
+A little further on was a powerful motorbike ridden by a foreigner. He seemed okay, and he was running back to help. At the time I didn't know what had happened or whose fault it was. I only knew what it looked like, and it looked horrific.
+
+*Update: I later bumped into the rider. The man was a pedestrian who had stepped out in front of his bike. I've written about what happened next in [when it isn't your fault, the police were fairer than I expected](/articles/when-it-isnt-your-fault-the-police-were-fair).*
 
 About 250 yards later there was a second accident. A Thai woman was lying at the side of the road with her motorbike on its side. Someone was already helping her and had put a cloth over her to keep her out of the rain. She was moving, and she still had her helmet on.
 
