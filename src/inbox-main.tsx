@@ -40,6 +40,8 @@ if (window.location.pathname !== '/inbox') {
       try {
         if (isShane) { localStorage.setItem(OWNER_KEY, '1'); localStorage.setItem('sr_has_session', '1'); }
         else if (!user) localStorage.removeItem(OWNER_KEY);
+        // Signed out (or someone else): drop the phone's copy of Shane's reminders.
+        if (!isShane) localStorage.removeItem('inbox_snapshot_v1');
       } catch { /* ignore */ }
       if (!isShane) { openFullSite(); return; }
       if (rendered || fullSite) return;

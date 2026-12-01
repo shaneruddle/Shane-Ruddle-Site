@@ -4,6 +4,7 @@ import { Reorder, useDragControls } from 'motion/react';
 import { auth, db } from '../firebase';
 import {
   collection, doc, onSnapshot, runTransaction, writeBatch, serverTimestamp, increment, updateDoc, query, where, orderBy, limit, getDocs, getDocsFromServer, setDoc, deleteDoc,
+  disableNetwork, enableNetwork, Timestamp,
 } from 'firebase/firestore';
 import {
   Loader2, Sun, Hourglass, Plus, Pin, Settings, Mic, ListChecks, SlidersHorizontal, Search, ArrowUp, Check, Lightbulb, StickyNote, Flag, Repeat as RepeatIcon,
@@ -41,6 +42,29 @@ type Screen = { view: View; area?: string; seg?: 'all' | 'todo' | 'notes' };
 const OUTBOX_KEY = 'inbox_outbox_v1';
 const readOutbox = (): Pending[] => { try { return JSON.parse(localStorage.getItem(OUTBOX_KEY) || '[]'); } catch { return []; } };
 const writeOutbox = (p: Pending[]) => localStorage.setItem(OUTBOX_KEY, JSON.stringify(p));
+
+// Last copy of the reminders that came from the server, kept in localStorage (not IndexedDB, which jammed Safari:
+// see src/firebase.ts). Reminders draws from it straight away, so a slow or stuck connection after the iPhone app
+// wakes up no longer leaves Shane on a spinner. Saves still go through the server, so nothing old can be written back.
+const SNAPSHOT_KEY = 'inbox_snapshot_v1';
+const SNAPSHOT_MAX = 2_500_000;
+const isTs = (v: unknown): v is { seconds: number; nanoseconds: number } => !!v && typeof v === 'object' && typeof (v as { seconds?: unknown }).seconds === 'number' && typeof (v as { nanoseconds?: unknown }).nanoseconds === 'number' && Object.keys(v).every(k => k === 'seconds' || k === 'nanoseconds' || k === 'type');
+const readSnapshot = (): { items: Item[]; areas: Area[] } | null => {
+  try {
+    const raw = localStorage.getItem(SNAPSHOT_KEY);
+    if (!raw) return null;
+    const snap = JSON.parse(raw, (_k, v) => (isTs(v) ? new Timestamp(v.seconds, v.nanoseconds) : v));
+    return Array.isArray(snap?.items) && Array.isArray(snap?.areas) && snap.areas.length ? snap : null;
+  } catch { return null; }
+};
+const writeSnapshot = (items: Item[], areas: Area[]) => {
+  try {
+    const raw = JSON.stringify({ items, areas, at: Date.now() });
+    if (raw.length > SNAPSHOT_MAX) localStorage.removeItem(SNAPSHOT_KEY);
+    else localStorage.setItem(SNAPSHOT_KEY, raw);
+  } catch { /* storage full: just open from the server next time */ }
+};
+const withTimeout = <T,>(p: Promise<T>, ms: number) => Promise.race([p, new Promise<undefined>(r => setTimeout(r, ms))]);
 
 const REPEATS: { label: string; value: string }[] = [
   { label: 'Never', value: '' }, { label: 'Daily', value: 'daily:1' }, { label: 'Weekdays', value: 'weekdays:1' },
@@ -109,9 +133,12 @@ export default function InboxApp({ onExit, onCircle, onPhotos, onEnquiries, onPo
   };
   // ?home stops the homepage sending Shane straight back to Reminders.
   const toWebsite = () => { window.location.href = '/?home'; };
-  const [items, setItems] = useState<Item[]>([]);
-  const [areas, setAreas] = useState<Area[]>([]);
-  const [ready, setReady] = useState({ items: false, areas: false });
+  const [saved] = useState(readSnapshot);
+  const [items, setItems] = useState<Item[]>(() => saved?.items || []);
+  const [areas, setAreas] = useState<Area[]>(() => saved?.areas || []);
+  const [ready, setReady] = useState({ items: !!saved, areas: !!saved });
+  // True once this open has heard from the server (until then the list may be the copy kept on the phone).
+  const [synced, setSynced] = useState(false);
   const [loadError, setLoadError] = useState('');
   const [slow, setSlow] = useState(false);
   const [outbox, setOutbox] = useState<Pending[]>(readOutbox);
@@ -164,22 +191,75 @@ export default function InboxApp({ onExit, onCircle, onPhotos, onEnquiries, onPo
 
   // ---- data ----
   useEffect(() => {
-    const offItems = onSnapshot(collection(db, 'inbox_items'), snap => {
-      setItems(snap.docs.map(d => ({ id: d.id, ...d.data() } as Item)));
-      setReady(r => ({ ...r, items: true }));
-    }, err => { console.error('Inbox load failed:', err.code, err.message); setLoadError(err.code === 'permission-denied' ? 'Reminders & Notes is only for Shane\'s account. Sign out and back in with it.' : `Couldn't load your reminders (${err.code}).`); });
-    const offAreas = onSnapshot(collection(db, 'inbox_areas'), snap => {
-      setAreas(snap.docs.map(d => ({ id: d.id, ...d.data() } as Area)).sort((a, b) => (a.order ?? 99) - (b.order ?? 99)));
-      setReady(r => ({ ...r, areas: true }));
-    }, err => { console.error('Inbox areas failed:', err.code, err.message); setLoadError(`Couldn't load your reminders (${err.code}).`); });
-    const slowTimer = setTimeout(() => setSlow(true), 12_000);
+    // Listen to both collections. If nothing has come from the server a few seconds after opening (or after the app
+    // comes back from the background), restart the connection: a fresh sign-in token, then Firestore's network off
+    // and on. On iPhone the old connection can hang without ever failing, which used to leave the spinner up for good.
+    const got = { items: false, areas: false };
+    const latest: { items: Item[] | null; areas: Area[] | null } = { items: null, areas: null };
+    let offItems = () => {};
+    let offAreas = () => {};
+    let stopped = false;
+    let kicking = false;
+    let kicks = 0;
+    let kickTimer: ReturnType<typeof setTimeout> | undefined;
+    const isSynced = () => got.items && got.areas;
+    const remember = () => { if (latest.items && latest.areas && isSynced()) writeSnapshot(latest.items, latest.areas); };
+    const subscribe = () => {
+      offItems = onSnapshot(collection(db, 'inbox_items'), snap => {
+        // An empty "from cache" answer only means no signal yet: keep showing the phone's copy instead.
+        if (snap.metadata.fromCache && !got.items && saved) return;
+        const list = snap.docs.map(d => ({ id: d.id, ...d.data() } as Item));
+        if (!snap.metadata.fromCache) got.items = true;
+        latest.items = list;
+        setItems(list);
+        setReady(r => ({ ...r, items: true }));
+        if (isSynced()) { setSynced(true); setSlow(false); remember(); }
+      }, err => { console.error('Inbox load failed:', err.code, err.message); setLoadError(err.code === 'permission-denied' ? 'Reminders & Notes is only for Shane\'s account. Sign out and back in with it.' : `Couldn't load your reminders (${err.code}).`); });
+      offAreas = onSnapshot(collection(db, 'inbox_areas'), snap => {
+        if (snap.metadata.fromCache && !got.areas && saved) return;
+        const list = snap.docs.map(d => ({ id: d.id, ...d.data() } as Area)).sort((a, b) => (a.order ?? 99) - (b.order ?? 99));
+        if (!snap.metadata.fromCache) got.areas = true;
+        latest.areas = list;
+        setAreas(list);
+        setReady(r => ({ ...r, areas: true }));
+        if (isSynced()) { setSynced(true); setSlow(false); remember(); }
+      }, err => { console.error('Inbox areas failed:', err.code, err.message); setLoadError(`Couldn't load your reminders (${err.code}).`); });
+    };
+    const watch = (ms: number) => { clearTimeout(kickTimer); kickTimer = setTimeout(() => { if (!isSynced()) kick(); }, ms); };
+    const kick = async () => {
+      if (kicking || stopped || isSynced() || document.visibilityState === 'hidden' || kicks >= 4) return;
+      kicking = true;
+      kicks++;
+      try {
+        offItems(); offAreas();
+        await withTimeout(auth.currentUser?.getIdToken(true) ?? Promise.resolve(undefined), 5000).catch(() => {});
+        await withTimeout(disableNetwork(db), 3000).catch(() => {});
+        await withTimeout(enableNetwork(db), 3000).catch(() => {});
+      } finally {
+        kicking = false;
+      }
+      if (stopped) return;
+      subscribe();
+      watch(8000);
+    };
+    subscribe();
+    watch(6000);
+    const slowTimer = setTimeout(() => setSlow(true), 15_000);
     const tick = setInterval(() => setClock({ day: bkkToday(), time: bkkNowTime() }), 30_000);
-    const on = () => setOnline(true);
+    const on = () => { setOnline(true); if (!isSynced()) { kicks = 0; kick(); } };
     const off = () => setOnline(false);
+    const back = () => { if (document.visibilityState === 'visible' && !isSynced()) { kicks = 0; watch(1500); } };
     window.addEventListener('online', on);
     window.addEventListener('offline', off);
-    return () => { offItems(); offAreas(); clearInterval(tick); clearTimeout(slowTimer); window.removeEventListener('online', on); window.removeEventListener('offline', off); };
-  }, []);
+    document.addEventListener('visibilitychange', back);
+    window.addEventListener('pageshow', back);
+    return () => {
+      stopped = true;
+      offItems(); offAreas(); clearInterval(tick); clearTimeout(slowTimer); clearTimeout(kickTimer);
+      window.removeEventListener('online', on); window.removeEventListener('offline', off);
+      document.removeEventListener('visibilitychange', back); window.removeEventListener('pageshow', back);
+    };
+  }, [saved]);
 
   useEffect(() => {
     if (!ready.items) return;
@@ -702,7 +782,7 @@ export default function InboxApp({ onExit, onCircle, onPhotos, onEnquiries, onPo
   // ---- home: the deck ----
   const greeting = clock.time < '12:00' ? 'Morning' : clock.time < '17:00' ? 'Afternoon' : 'Evening';
   const dateLine = new Date(`${now}T12:00:00+07:00`).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Asia/Bangkok' });
-  const syncLabel = !online ? `Offline${unsynced.length ? `, ${unsynced.length} on phone` : ''}` : unsynced.length ? `Uploading ${unsynced.length}` : sortingCount ? `Sorting ${sortingCount}` : '';
+  const syncLabel = !online ? `Offline${unsynced.length ? `, ${unsynced.length} on phone` : ''}` : !synced ? 'Connecting' : unsynced.length ? `Uploading ${unsynced.length}` : sortingCount ? `Sorting ${sortingCount}` : '';
 
   // Every open reminder, idea and note in one list, in Shane's order (drag to reorder, newest on top by default).
   const allReminders = items.filter(i => isOpen(i)).sort((a, b) => todaySortKey(b) - todaySortKey(a));
