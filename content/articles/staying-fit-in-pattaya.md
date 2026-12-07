@@ -43,3 +43,5 @@ Get involved. Join the LINE groups and clubs for whatever you're into. If you pl
 For tips on food, read [eating healthily in Pattaya](/articles/eating-healthily-in-pattaya). For more on life here, read [living in Pattaya](/articles/living-in-pattaya) and [what I wish I'd known before moving to Thailand](/articles/what-i-wish-id-known-before-moving-to-thailand).
 
 If running's your thing, read [where to run in Pattaya](/articles/running-is-booming-in-thailand).
+
+More in [living sober in Pattaya](/articles/living-sober-in-pattaya) and [Pattaya's gym explosion](/articles/pattayas-gym-explosion).

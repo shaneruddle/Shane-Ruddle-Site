@@ -35,3 +35,5 @@ That's exactly the question I'm asking at Hemingways Lakeside. I'm starting to f
 It may be time to pivot towards something more niche, or towards something like wellness, which is trending at the moment. More on Lakeside in [my business failures](/articles/my-business-failures).
 
 See also: [what selling 12 businesses in Pattaya taught me](/articles/what-selling-12-businesses-in-pattaya-taught-me).
+
+More in [rebranding a failing business: you don't have to sell to start again](/articles/rebranding-a-failing-business). And sometimes the answer is the opposite: [sticking to what you know](/articles/sometimes-youre-better-off-sticking-to-what-you-know).

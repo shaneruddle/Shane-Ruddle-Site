@@ -34,3 +34,5 @@ For whatever reason, the draw is here. And I think the longer you stay, the stro
 ## Go and look, but you'll probably be back
 
 I'm not saying never leave. If you think the grass is greener, go and see for yourself. But over the years, nearly everyone I've known who's done that has ended up wanting to come back to Thailand. More in [Dubai is the Ferrari, Thailand is the tuk-tuk](/articles/dubai-is-the-ferrari-thailand-is-the-tuk-tuk) and [do retirees leave Pattaya?](/articles/do-retirees-leave-pattaya)
+
+More in [why so many people who leave Pattaya end up coming back](/articles/why-people-who-leave-pattaya-come-back).

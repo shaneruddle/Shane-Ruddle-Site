@@ -37,3 +37,5 @@ It happens more and more. A buyer doesn't get the deal he wanted, so he takes hi
 Walking away from an agent who knows what you want, and who already has the alternatives, doesn't punish the agent nearly as much as it slows you down.
 
 See also: [when a landlord decides to go direct](/articles/when-a-landlord-decides-to-go-direct) and [buying a condo in Pattaya](/articles/buying-a-condo-in-pattaya).
+
+When you first get in touch, be specific: [vague enquiries get vague answers](/articles/dont-play-it-cool-with-your-agent).

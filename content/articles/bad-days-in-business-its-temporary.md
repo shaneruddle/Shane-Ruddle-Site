@@ -50,3 +50,5 @@ Grinding through alone works for me, but it isn't the right approach for everyon
 Bad days are part of running a business, and part of life. Notice them, don't make big decisions in the middle of one, and remind yourself it won't last. It never does.
 
 See also: [the best business advice I've been given](/articles/best-business-advice-ive-been-given), [what golf taught me about being mentally strong](/articles/what-golf-taught-me-about-being-mentally-strong) and [nobody really cares when your business is struggling](/articles/nobody-really-cares-when-your-business-is-struggling).
+
+More in [why a positive outlook matters in business](/articles/why-a-positive-outlook-matters-in-business).

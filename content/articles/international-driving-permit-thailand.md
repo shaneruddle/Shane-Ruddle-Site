@@ -4,6 +4,7 @@ seoTitle: "International Driving Permit Thailand (2026): Do You Need One?"
 description: "Do you need an International Driving Permit to drive in Thailand? What rental companies and police check, 1949 vs 1968 permits, motorbikes and insurance."
 category: Car Rental
 date: 2026-11-22
+updated: 2026-12-07
 ---
 
 Yes. If you're visiting Thailand and plan to drive, bring an International Driving Permit (IDP) along with your licence from home. You can usually rent a car without one, but at a police checkpoint you'll often be fined ฿500 if you don't have an IDP or a Thai licence. I've run Pattaya Rent a Car since 2010, and this is the question I'm asked more than any other before people fly.
@@ -24,7 +25,7 @@ The catch is the police. If you're stopped and only have your licence from home,
 
 ## Where do you get an IDP?
 
-You get it in your home country, before you travel. You can't get one once you're in Thailand.
+You get it in your home country, before you travel. You can't get one once you're in Thailand. If you're coming for Christmas, New Year or the rest of high season, sort it before you book your flights, not the week you fly.
 
 - **UK:** over the counter at participating PayPoint shops. Thailand uses the 1949 permit for UK drivers.
 - **USA:** from AAA, with a passport photo and a short form.
@@ -56,7 +57,7 @@ This is what I tell every customer who picks up a car from us in Pratumnak:
 3. Your passport, or a copy, if you don't have a Thai licence.
 4. The rental agreement and the rental company's phone number.
 
-Keep them together in the glovebox or a bag that goes everywhere with you. If you have an accident, call an ambulance or the police first if it's an emergency; otherwise phone the rental company before you do anything else. I've explained why in [driving in Pattaya](/articles/driving-in-pattaya).
+Keep them together in the glovebox or a bag that goes everywhere with you. If you have an accident, call an ambulance or the police first if it's an emergency (the numbers are in [emergency numbers in Thailand](/articles/emergency-numbers-in-thailand)); otherwise phone the rental company before you do anything else. I've explained why in [driving in Pattaya](/articles/driving-in-pattaya). And for what to expect on the roads themselves, read [what you see on Pattaya's roads when nobody enforces the rules](/articles/what-you-see-on-pattayas-roads).
 
 ## The short version
 

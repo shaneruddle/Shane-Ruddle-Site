@@ -3,6 +3,7 @@ title: "Pattaya Is Quieter This Year. Events Won't Fix It"
 description: "A Pattaya business owner on this year's tourism slowdown: what his own numbers show, why festivals are only a short-term fix, and how Thailand's poorly timed policy headlines aren't helping."
 category: Pattaya News
 date: 2026-11-14
+updated: 2026-12-07
 ---
 
 Pattaya is quieter this year, and the numbers in my own businesses show it. The city's answer is more events. They're great for a few days, but I don't think they're the long-term fix. More in [why tourism in Thailand is down](/articles/why-tourism-in-thailand-is-down).
@@ -22,6 +23,12 @@ Festivals bring a big crowd for a few days, and I'm all for them. But they don't
 Pattaya follows the trend for Thailand, and Thailand's tourism is down. A lot of that is beyond the city's control. People around the world are struggling, disposable income is falling, and a holiday in Pattaya is something people can do without. When money is tight, they travel locally instead of long haul.
 
 Pattaya has survived plenty of downturns before, mainly because its visitors come from so many different countries and backgrounds. I expect it to survive this one too.
+
+## Update, December 2026
+
+Since I wrote this, the national figures have come in. Thailand had about 25.5 million international arrivals in the first ten months of 2026, down about 4.6% on the same period last year, and visitor spending was down nearly 3%. Malaysia, Thailand's second-biggest market, was down around 16%.
+
+The fireworks festival went ahead on 27 and 28 November, and high season is now under way. For my wider view on events, read [Pattaya the event city](/articles/pattaya-the-event-city).
 
 ## Thailand isn't helping itself
 

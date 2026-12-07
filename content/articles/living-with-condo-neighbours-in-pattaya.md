@@ -49,3 +49,5 @@ If you rent a condo in Thailand, expect thin walls and some noise, and expect to
 There's always a path to peace. Use it.
 
 To pick the right part of town before you choose a building, see my [Pattaya areas guide](/areas).
+
+On a more serious side of condo life, read [balcony falls in Pattaya: my theories, and what could help](/articles/balcony-falls-in-pattaya).

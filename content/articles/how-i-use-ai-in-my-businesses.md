@@ -42,3 +42,5 @@ Make your knowledge portable. AI companies keep releasing better models, and you
 I keep everything in a GitHub repository. That way I can use Claude, Gemini or ChatGPT, and switch between them without much trouble.
 
 If you've never used AI at all, start with the simpler advice in [how I run seven businesses](/articles/how-i-run-seven-businesses).
+
+For the downside I've noticed, read [is AI taking the enjoyment out of the process?](/articles/is-ai-taking-the-enjoyment-out-of-the-process).

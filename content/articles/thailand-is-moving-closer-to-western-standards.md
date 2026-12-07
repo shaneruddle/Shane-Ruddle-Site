@@ -49,3 +49,5 @@ The "Wild West" had real costs: scams, money laundering, unfair competition from
 The old Thailand is going, and on balance that's probably right for the country. But anyone starting a business here today needs to do it properly from the start. Learning on the job is a luxury the new Thailand doesn't really allow.
 
 See also: [banking in Thailand for foreigners](/articles/banking-in-thailand-for-foreigners), [how my mindset in Thailand has changed](/articles/how-my-mindset-in-thailand-has-changed) and [tax in Thailand: why you need a Thai accountant](/articles/tax-in-thailand-why-you-need-a-thai-accountant).
+
+It isn't all the way there yet: read [Thailand is moving forward, but there are daily reminders of how far it has to go](/articles/daily-reminders-thailand-has-a-long-way-to-go).

@@ -42,3 +42,5 @@ None of this means I want to go back. I don't miss grey skies for months at a ti
 If you're thinking of moving to Thailand, expect to miss some odd things. For me, it's not the big things. It's cold mornings, a decent ready meal, and a pint at the club after a round.
 
 See also: [why everyone who leaves Thailand comes back](/articles/why-everyone-who-leaves-thailand-comes-back). And on the time of year I miss home most, read [Christmas in Pattaya](/articles/christmas-in-pattaya).
+
+For the rest of my list, read [the downsides of living in Thailand (for me)](/articles/downsides-of-living-in-thailand).

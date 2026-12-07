@@ -44,3 +44,5 @@ For what each neighbourhood is like, see [the best area to live in Pattaya](/art
 When you're ready to look, [East Coast Real Estate](https://thaiproperty.com) can show you what's available.
 
 Before you sign, read [what living with condo neighbours is really like](/articles/living-with-condo-neighbours-in-pattaya) and [why renting direct can leave you with nowhere to go](/articles/renting-direct-in-pattaya).
+
+On a more serious note about high-rise living, read [balcony falls in Pattaya: my theories, and what could help](/articles/balcony-falls-in-pattaya). For why I've never bought the home I live in, read [why I've always rented my home in Pattaya](/articles/why-ive-always-rented-my-home).

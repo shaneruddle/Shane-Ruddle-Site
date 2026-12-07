@@ -66,3 +66,5 @@ I'd go further. Be a little sceptical even of so-called professionals. Rules her
 It's the same advice you'd give anyone, anywhere. Look for someone with real experience in the specific thing you're asking about. Look for an expert, not an internet expert.
 
 Don't take anything as fact, whether it comes from a bar, the internet or an office. Check it. Something that sounds solid can still turn out to be wrong. And if a decision could cost you money or a relationship, get information from as many people as you can before you make it.
+
+Be careful with single stories too: read [how one person's experience becomes "the norm"](/articles/how-one-persons-experience-becomes-the-norm). And sometimes it's fine to [let people make their own mistakes](/articles/let-people-make-their-own-mistakes).

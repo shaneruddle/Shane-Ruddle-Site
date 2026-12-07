@@ -46,3 +46,5 @@ My old boss, Dave, runs the Sportsman on Soi 13. He had the chance to buy the re
 He bought it, and I know he doesn't regret it. More in [from bar manager to 7 businesses](/articles/bar-manager-to-7-businesses) and [valuing a business in Pattaya](/articles/valuing-a-business-in-pattaya).
 
 The latest example is coffee: read [why coffee shops are the new beer bars in Pattaya](/articles/coffee-shops-are-the-new-beer-bars-in-pattaya).
+
+Most copycats look clever in the busy months, but [anyone can make money in high season](/articles/anyone-can-make-money-in-high-season). The real test is the low season.

@@ -34,3 +34,5 @@ That's how I'd budget it, but it's not how you pay. Most parents pay term by ter
 For more on family life here, read [is Pattaya good for families?](/articles/is-pattaya-good-for-families), and for the rest of your budget, [Is Pattaya Expensive?](/articles/is-pattaya-expensive)
 
 Want to work in a school? Read [teaching English in Pattaya](/articles/teaching-english-in-pattaya).
+
+For my own family's experience, read [raising my boys in Pattaya](/articles/raising-my-boys-in-pattaya).

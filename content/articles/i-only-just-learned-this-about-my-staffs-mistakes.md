@@ -46,3 +46,5 @@ So my takeaway is simple: we need to be more professional and get things written
 ## The other side
 
 Some owners will say this is unfair: why should the business pay for something it didn't do? The answer the law gives is that the business chose the employee, benefits from their work, and is better placed to carry the risk than the customer. Employees, for their part, are protected from having their wages stripped for every mistake. It's a balance, and after thinking about it, I think it's a fair one. More in [hiring and firing in Pattaya](/articles/hiring-and-firing-in-pattaya).
+
+More in [shrugging your shoulders isn't a defence: liability through neglect](/articles/liability-through-neglect).

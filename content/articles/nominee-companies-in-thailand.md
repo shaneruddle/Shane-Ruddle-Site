@@ -58,3 +58,5 @@ Supporters of the crackdown say the rules exist to keep Thai land in Thai hands,
 For my theory on why this is happening now, read [is the nominee crackdown really about the OECD?](/articles/is-the-nominee-crackdown-really-about-the-oecd)
 
 For the latest court cases, read [the Hua Hin nominee cases](/articles/the-hua-hin-nominee-cases), and for why the uncertainty is the real worry, [the scariest part of Thai law](/articles/the-scariest-part-of-thai-law).
+
+If you're thinking of running one from abroad, read [owning a business in Thailand from overseas](/articles/owning-a-business-in-thailand-from-overseas). And for how the UK compares, read [Thais can own a business in England](/articles/thais-can-own-a-business-in-england).

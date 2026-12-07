@@ -46,3 +46,5 @@ Delegating too early or too far can go wrong. If your staff aren't trained, or y
 Learn to delegate before you need to. Put a price on your time, hand jobs over even when your team is busy, and resist the urge to be the busiest person in the business. Your most valuable work is the thinking nobody else can do.
 
 See also: [from employee to owner](/articles/from-employee-to-owner), [what makes a good manager in Pattaya](/articles/what-makes-a-good-manager-in-pattaya) and [why the owner isn't the best person to fix your problem](/articles/why-the-owner-isnt-the-best-person-to-fix-your-problem).
+
+More in [why being a perfectionist is a curse in business](/articles/why-being-a-perfectionist-is-a-curse-in-business).

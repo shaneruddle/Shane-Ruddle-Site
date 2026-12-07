@@ -30,3 +30,5 @@ But if you don't, it's just like golf. The situation in front of you spills over
 Don't let one good or bad moment decide the next one. Stay in the moment, zoom out when it feels like you're going backwards, and don't be afraid to step away for a while.
 
 See also: [small improvements, big results](/articles/small-improvements-big-results) and [business isn't just about making money](/articles/business-isnt-just-about-making-money).
+
+More in [why a positive outlook matters in business, even when it's hard](/articles/why-a-positive-outlook-matters-in-business).

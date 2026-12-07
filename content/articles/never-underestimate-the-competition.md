@@ -42,3 +42,5 @@ If you're determined to try, you'd need to:
 Don't assume working harder is enough. Respect the businesses that are already there, especially their regulars. Unless you can genuinely offer something different and stick at it for years, pick a different market.
 
 See also: [sometimes pivoting is the best option](/articles/sometimes-pivoting-is-the-best-option), [not every business fails because of the money](/articles/not-every-business-fails-because-of-the-money) and [first mover, then five copycats](/articles/first-mover-then-five-copycats).
+
+More in [you can't win them all: my missed opportunities](/articles/you-cant-win-them-all-missed-opportunities).

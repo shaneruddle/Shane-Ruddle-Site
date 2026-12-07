@@ -30,3 +30,5 @@ Now I have seven, and not every one of them is thriving. That's been a 20-year e
 ## My advice
 
 If you're an employee who wants to follow that path, be patient, and take it one step at a time. Start small, keep your job while you learn, and build from there.
+
+More in [why business owners struggle to delegate](/articles/why-business-owners-struggle-to-delegate).

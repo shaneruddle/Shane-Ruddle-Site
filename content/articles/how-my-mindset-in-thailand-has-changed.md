@@ -43,3 +43,5 @@ She didn't react. She's still my visa agent and still a friend. I'm sure I lost 
 ## My advice
 
 If you're new here, learn this early. Being right isn't enough. Keep your cool, especially in a government office, because the consequences of losing it are far bigger than whatever you're upset about. More in [cultural mistakes in Thailand](/articles/cultural-mistakes-in-thailand). For how Thailand treats foreigners compared with the UK, read [immigrants in the UK vs foreigners in Thailand](/articles/immigrants-in-the-uk-vs-foreigners-in-thailand).
+
+More in [why I keep a low profile in business, especially in Thailand](/articles/why-i-keep-a-low-profile).

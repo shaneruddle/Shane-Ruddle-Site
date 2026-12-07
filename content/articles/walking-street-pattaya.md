@@ -30,3 +30,5 @@ There's a big security presence: tourist police, regular police, security guards
 Go and see it at least once, even if bars aren't your thing. Have dinner, listen to some live music and walk the length of it.
 
 For more, read [a night out in Pattaya beyond Walking Street](/articles/nightlife-in-pattaya), [things to do in Pattaya](/articles/things-to-do-in-pattaya) and [why Pattaya's old reputation is out of date](/articles/pattaya-old-reputation-out-of-date). And on whether the city should scrap it: [should Pattaya ditch Walking Street?](/articles/should-pattaya-ditch-walking-street)
+
+More in [Walking Street has changed: from night out to sightseeing](/articles/walking-street-has-changed).

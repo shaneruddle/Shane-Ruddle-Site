@@ -44,3 +44,5 @@ Food in particular is very individual. Ten people can order exactly the same mea
 I'd like to think people who've been here a while understand that I can't possibly know everything that goes on in my businesses, or be responsible for everyone's actions. More in [how I handle an unfair one-star review](/articles/how-i-handle-an-unfair-one-star-review) and [the customer isn't always right](/articles/the-customer-isnt-always-right).
 
 And on the people who use my name to ask for money off, read [real friends don't ask for a discount](/articles/real-friends-dont-ask-for-a-discount).
+
+More in [why being a perfectionist is a curse in business](/articles/why-being-a-perfectionist-is-a-curse-in-business).

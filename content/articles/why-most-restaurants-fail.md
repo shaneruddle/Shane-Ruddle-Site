@@ -44,3 +44,5 @@ Some businesses do make money quickly, and a big cash buffer can make owners com
 Don't just budget to open. Budget to survive. Put aside at least half your fixed costs for a year, plan for the worst year, and be honest with yourself about whether the business is actually moving forward.
 
 See also: [opening a restaurant in Pattaya](/articles/opening-a-restaurant-in-pattaya), [not every business fails because of the money](/articles/not-every-business-fails-because-of-the-money) and [why the restaurant business is the toughest](/articles/why-the-restaurant-business-is-the-toughest).
+
+If yours is already struggling, read [rebranding a failing business](/articles/rebranding-a-failing-business).

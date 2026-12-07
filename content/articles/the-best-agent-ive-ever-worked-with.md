@@ -36,3 +36,5 @@ She flips that. Her attitude is: here's the platform, here are the foundations, 
 That applies to anyone in any business, not just property. The company can give you the tools, but nobody can do the work for you. Take control of it. Be proactive over reactive. Be more like her. More in [working as a property agent in Pattaya](/articles/working-as-a-property-agent-in-pattaya) and [what makes a good manager in Pattaya](/articles/what-makes-a-good-manager-in-pattaya).
 
 For the buyer's side of the relationship, read [don't blame the agent when the seller says no](/articles/dont-blame-the-agent-when-the-seller-says-no), and for what happens when agencies share a deal, [the co-broke that left a bitter taste](/articles/the-co-broke-that-left-a-bitter-taste).
+
+If you're the buyer, help your agent help you: read [don't play it cool with your agent](/articles/dont-play-it-cool-with-your-agent). And if an agent goes out of their way for you, read [should you tip a property agent you didn't use?](/articles/should-you-tip-a-property-agent-you-didnt-use).

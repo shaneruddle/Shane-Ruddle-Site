@@ -60,3 +60,5 @@ If a friend came to me tomorrow wanting to start or buy a business in Pattaya, I
 For more on buying, read my series: [why buy rather than start](/articles/why-buy-a-business-in-pattaya), [how to value a business](/articles/valuing-a-business-in-pattaya), [leases, landlords and paperwork](/articles/business-leases-and-landlords-in-pattaya) and [taking over: the first few months](/articles/taking-over-a-business-in-pattaya).
 
 If you're thinking of starting or buying a business here and want to swap notes, [get in touch](/contact).
+
+If you're retired and looking for a project, read [don't buy a business just for something to do](/articles/dont-buy-a-business-just-for-something-to-do) first. For how Thailand compares with its neighbours, read [Japan and Vietnam make it easier than Thailand](/articles/japan-and-vietnam-make-it-easier-than-thailand). And before you go looking for a local partner, read [why finding a Thai business partner is nearly impossible for a small business](/articles/why-finding-a-thai-business-partner-is-nearly-impossible).

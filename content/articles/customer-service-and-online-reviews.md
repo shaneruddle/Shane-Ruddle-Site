@@ -55,3 +55,5 @@ Reviews are only part of it. Here's [how I market the businesses](/articles/mark
 Response times. And, to borrow Jeff Bezos's philosophy, be almost obsessed with customer service.
 
 For more on running the businesses, read [how I run seven businesses](/articles/how-i-run-seven-businesses) and [managing Thai staff](/articles/managing-thai-staff). If you need a car, try [Pattaya Rent a Car](https://pattayarentacar.com).
+
+More in [why every business needs a feedback loop](/articles/why-every-business-needs-a-feedback-loop).

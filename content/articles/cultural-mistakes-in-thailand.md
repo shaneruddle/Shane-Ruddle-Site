@@ -46,3 +46,5 @@ Learn the language ([here's my own honest experience](/articles/learning-thai)).
 For more, read [what I wish I'd known before moving to Thailand](/articles/what-i-wish-id-known-before-moving-to-thailand), [the expat habits that drive me mad](/articles/things-expats-do-that-drive-me-mad) and [retiring in Pattaya](/articles/retiring-in-pattaya).
 
 For relationships specifically, read [relationships in Pattaya: an honest take](/articles/relationships-in-pattaya).
+
+For how I learned some of these the hard way, read [my first lessons managing Thai staff](/articles/my-first-lessons-managing-thai-staff). And on friendships, read [why deep friendships with Thais take time](/articles/why-deep-friendships-with-thais-take-time).

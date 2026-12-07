@@ -42,3 +42,5 @@ Cajun Life Cafe has a lot of American customers. Its original owner was American
 ## Don't stay in your bubble
 
 These pockets are useful to know about, but don't limit yourself to them. You don't need to live in Wongamat because you're Russian, or on Soi Buakhao because you're British. Pattaya is at its best when you mix. More in [making friends in Pattaya](/articles/making-friends-in-pattaya) and [the best area to live in Pattaya](/articles/best-area-to-live-in-pattaya).
+
+More in [Pattaya's second wave: why I think Indian and Chinese visitors are its future](/articles/pattayas-second-wave).

@@ -38,3 +38,5 @@ The bigger mistake is taking the wrong advice. You meet a guy in a bar who's liv
 Get your Thai driving licence. It makes life here so much easier, from police checkpoints to using it as ID instead of your passport.
 
 For more, read [what I wish I'd known before moving to Thailand](/articles/what-i-wish-id-known-before-moving-to-thailand), [making friends in Pattaya](/articles/making-friends-in-pattaya) and [is Pattaya expensive?](/articles/is-pattaya-expensive) For malls and markets, read [shopping in Pattaya](/articles/shopping-in-pattaya), and for what to eat, [Thai food for newcomers](/articles/thai-food-for-newcomers).
+
+Don't over-plan it, though: [part of the fun is not knowing](/articles/let-people-make-their-own-mistakes).

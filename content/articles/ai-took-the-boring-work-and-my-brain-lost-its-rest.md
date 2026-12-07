@@ -40,3 +40,5 @@ Is there a risk? Of course. But a risk compared to what? Take a blog post. With 
 Most of what I do isn't so critical that a small error is the end of the world. I'd rather get things done, even if they aren't perfect.
 
 That said, I still check the things that really matter, like contracts, money and anything legal, myself. I'm still the orchestrator, and the important decisions are still mine. Lean in where mistakes are cheap, and keep your own judgement where they aren't.
+
+On a related worry, read [is AI taking the enjoyment out of the process?](/articles/is-ai-taking-the-enjoyment-out-of-the-process).

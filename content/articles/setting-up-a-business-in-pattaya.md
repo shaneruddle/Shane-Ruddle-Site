@@ -43,3 +43,5 @@ If you're set on starting from scratch, keep the risk low. Don't invest too much
 For the ownership rules and Thai partners, read [starting or buying a business in Pattaya](/articles/starting-or-buying-a-business-in-pattaya). This is part of my series on working in Pattaya: read [finding a job as a foreigner](/articles/finding-a-job-in-pattaya), [teaching English](/articles/teaching-english-in-pattaya), [working in hospitality](/articles/working-in-hospitality-in-pattaya) and [working remotely](/articles/working-remotely-in-pattaya). Once you're open, read [marketing a small business in Pattaya](/articles/marketing-a-small-business-in-pattaya).
 
 If you're thinking of a coffee shop, read [why coffee shops are the new beer bars](/articles/coffee-shops-are-the-new-beer-bars-in-pattaya) first.
+
+More in [the Wild West is over: Thailand is moving closer to Western standards](/articles/thailand-is-moving-closer-to-western-standards).

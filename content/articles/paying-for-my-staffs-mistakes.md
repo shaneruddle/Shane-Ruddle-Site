@@ -46,3 +46,5 @@ When you weigh it all up, the money matters far more to them than to me. If I ma
 The one thing I always do is make sure the same mistake doesn't happen again. After the deposit mix-up, the rule is now written down, so there's no ambiguity next time.
 
 With something like a car accident, there's not much you can put in place. Asking for a small contribution makes people think twice about being careless. Beyond that, if you own a business with a lot of staff, accept that paying for other people's mistakes is part of the job. More in [hiring and firing in Pattaya](/articles/hiring-and-firing-in-pattaya).
+
+There's a limit, though: read [I can't be responsible for every mistake my staff make](/articles/i-cant-be-responsible-for-every-staff-mistake) and [shrugging your shoulders isn't a defence: liability through neglect](/articles/liability-through-neglect).

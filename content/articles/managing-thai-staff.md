@@ -36,3 +36,5 @@ People will come and go. Eventually a few will fit and stay, and you might not k
 If you're thinking of hiring from abroad, read my advice on [hiring foreign staff in Pattaya](/articles/hiring-foreign-staff-in-pattaya), and for the bigger picture, [starting or buying a business in Pattaya](/articles/starting-or-buying-a-business-in-pattaya). And if it's a restaurant you're running, here's [what I've learned running Hemingways](/articles/running-a-restaurant-and-bar-in-pattaya). If you also employ foreigners, read [managing foreign vs Thai staff](/articles/managing-foreign-staff-vs-thai-staff).
 
 For how easy it is to misread what's going on, read [lost in translation: "Batman"](/articles/lost-in-translation-batman), and on theft, [why the owner shares the blame](/articles/staff-stealing-in-pattaya).
+
+Even after all these years, I still have to choose between [an arm around the shoulder or a telling off](/articles/arm-around-the-shoulder-or-a-telling-off). And if you're worried about being too soft, read [is kindness seen as weakness?](/articles/is-kindness-seen-as-weakness).

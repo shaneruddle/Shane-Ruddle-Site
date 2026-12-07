@@ -41,3 +41,5 @@ Long term, though, I think Pattaya has an awful lot of growth in it. (More in [w
 If you're buying, read my guide to [buying a condo in Pattaya](/articles/buying-a-condo-in-pattaya). If you're selling, read [selling a condo in Pattaya](/articles/selling-a-condo-in-pattaya), and if you're letting, [renting out your condo](/articles/renting-out-your-condo-in-pattaya). To register what you're looking for, contact [Alan Bolton Property Consultants](https://pattaya-property.net) or [East Coast Real Estate](https://thaiproperty.com). And if you're worried about all the new building, read [is Pattaya overbuilt?](/articles/is-pattaya-overbuilt)
 
 For why buyers have gone quiet, read [confidence has gone from Thailand's property market](/articles/confidence-has-gone-from-thailands-property-market).
+
+For some of the history behind today's market, read [how the 2011 Bangkok floods changed Pattaya](/articles/how-the-2011-bangkok-floods-changed-pattaya) and [Pattaya keeps building, even when the old ones sit empty](/articles/pattaya-keeps-building).

@@ -86,3 +86,5 @@ For more on day-to-day life here, read [what it's really like living in Pattaya]
 For the kids, read [playing football in Pattaya](/articles/playing-football-in-pattaya), and for the bigger picture, why [Thailand should be welcoming families](/articles/thailand-should-be-welcoming-families).
 
 Want more stories like this? [Join my newsletter](/newsletter). For help at home, read [hiring a maid or housekeeper](/articles/hiring-a-maid-in-pattaya).
+
+For the biggest family attraction being talked about for the area, read [Disneyland in Chonburi? I'd love to be proved wrong](/articles/disneyland-in-chonburi). For the personal side, read [raising my boys in Pattaya: the best bits, and the hard part still to come](/articles/raising-my-boys-in-pattaya).

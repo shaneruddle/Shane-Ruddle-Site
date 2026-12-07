@@ -69,3 +69,5 @@ But here's the thing. The people I've met over the years who made money from pro
 Foreign ownership here is straightforward if you know the rules. Bring your money in properly, understand the fees, choose a reputable developer or a solid resale, and work with an agency that's accountable. Most of all, pick the building as carefully as the unit. That's where the money is made.
 
 If you're thinking of buying, [East Coast Real Estate](https://thaiproperty.com) and [Alan Bolton Property Consultants](https://pattaya-property.net) can help you find the right building and the right unit. If you're weighing a new build against an existing unit, read [off-plan vs resale condos](/articles/off-plan-vs-resale-condos-in-pattaya).
+
+For why I've never bought my own home here, read [why I've always rented my home in Pattaya](/articles/why-ive-always-rented-my-home).

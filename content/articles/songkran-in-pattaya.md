@@ -43,3 +43,5 @@ In the past I've driven round in the pickup with my sons in the back, just to se
 As for what to wear: swimming shorts and a top to protect you from the sun. There's no point wearing anything you don't want soaked.
 
 If you want to escape the chaos instead, [Pattaya Rent a Car](https://pattayarentacar.com) can help, but book early. For more, read [the best time to visit Pattaya](/articles/best-time-to-visit-pattaya), [driving in Pattaya](/articles/driving-in-pattaya) and [the best day trips from Pattaya](/articles/best-day-trips-from-pattaya).
+
+More in [Pattaya the event city](/articles/pattaya-the-event-city) and [why I skipped Loy Krathong this year](/articles/why-i-skipped-loy-krathong-this-year).

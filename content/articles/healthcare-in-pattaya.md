@@ -56,3 +56,5 @@ My whole family is insured with Pacific Cross, an international insurer, through
 Whether you're staying long term or even short term, get health insurance before you need it.
 
 For what else life here costs, see [Is Pattaya Expensive?](/articles/is-pattaya-expensive); if you're retiring, [retiring in Pattaya](/articles/retiring-in-pattaya); and if you're bringing children, [is Pattaya good for families?](/articles/is-pattaya-good-for-families)
+
+For my own experience, read [what healthcare in Thailand has really been like for me](/articles/healthcare-in-thailand-my-experience) and [nine hours in a UK hospital vs two hours in Pattaya](/articles/nine-hours-in-a-uk-hospital-vs-two-in-pattaya).

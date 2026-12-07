@@ -42,3 +42,5 @@ That just doesn't seem to happen in real estate. Something always comes up along
 If you're thinking of getting into real estate in Pattaya, go in with your eyes open. And if you're buying or renting, be patient with your agent. A lot more is going on behind the scenes than you might think.
 
 See also: [why starting a real estate agency is harder than it looks](/articles/why-starting-a-real-estate-agency-is-harder-than-it-looks) and [working as a property agent in Pattaya](/articles/working-as-a-property-agent-in-pattaya).
+
+More in [why sellers don't go back to the agent they bought through](/articles/why-sellers-dont-go-back-to-their-agent).

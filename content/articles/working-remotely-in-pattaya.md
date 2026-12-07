@@ -55,3 +55,5 @@ Check this before you move. If you spend 180 days or more in Thailand in a calen
 If you look into it and the numbers make sense, I think it's a move you won't regret.
 
 This is part of my series on working in Pattaya. Read [finding a job as a foreigner](/articles/finding-a-job-in-pattaya), [teaching English](/articles/teaching-english-in-pattaya) and [working in hospitality](/articles/working-in-hospitality-in-pattaya), and for the lifestyle side, [Pattaya for digital nomads](/articles/pattaya-for-digital-nomads).
+
+More in [the best places to work from in Pattaya](/articles/the-best-places-to-work-from-in-pattaya).

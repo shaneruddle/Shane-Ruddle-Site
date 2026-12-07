@@ -38,3 +38,5 @@ It also lingers because some Westerners who first came here 20-odd years ago sti
 Don't assume anyone works in that industry unless they make it very obvious. Don't get overfriendly. Treat everyone, and women especially, with respect. That goes for people who do work in the bar scene too. If you've treated someone with respect and got it wrong, you can always back out politely. More in [cultural mistakes in Thailand](/articles/cultural-mistakes-in-thailand) and [nightlife in Pattaya](/articles/nightlife-in-pattaya).
 
 For the other side of the story, read [why some women work in Pattaya's bar scene](/articles/why-some-women-work-in-pattayas-bar-scene). And on couples, read [no, they didn't all meet in a bar](/articles/they-didnt-all-meet-in-a-bar).
+
+More in [just be respectful: a note to men in Pattaya](/articles/just-be-respectful).

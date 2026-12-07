@@ -30,3 +30,5 @@ Once you really accept it, it's a little depressing. You're in it alone, and the
 But it's also freeing. Otherwise you're living under the illusion that your employees are in it for the long term and care about the business the way you do. Let that go, and you can stop being disappointed, and get on with running it.
 
 See also: [the text message that ruins your night](/articles/the-text-message-that-ruins-your-night).
+
+More in [nobody really cares when your business is struggling](/articles/nobody-really-cares-when-your-business-is-struggling).

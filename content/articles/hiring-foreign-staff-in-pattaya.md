@@ -69,3 +69,5 @@ Looking for work yourself? Read [finding a job in Pattaya as a foreigner](/artic
 And on why I hire locally on experience, read [in Pattaya, nobody really notices](/articles/in-pattaya-nobody-really-notices).
 
 Want more stories like this? [Join my newsletter](/newsletter).
+
+Finding Thai staff was once hard enough that I started a business to fix it: read [how I started Pattaya Job Centre](/articles/how-i-started-pattaya-job-centre).

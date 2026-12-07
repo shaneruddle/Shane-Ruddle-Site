@@ -30,3 +30,5 @@ Even some of my very good friends don't get a discount. Nobody's being difficult
 I do the same. When I go to Koh Chang and stay at my friend's place, 15 Palms, I pay full price when I check out, and I normally overtip because it's my friend's business. More in [Koh Chang from Pattaya](/articles/koh-chang-from-pattaya).
 
 That's the point. If you run a business and your friends do too, the best way to support each other is to pay your way. Friends don't expect discounts. More in [why Pattaya business owners help each other out](/articles/why-pattaya-business-owners-help-each-other-out) and [why my best customers are other business owners](/articles/why-my-best-customers-are-other-business-owners).
+
+More in [you can't build a business on your friends](/articles/you-cant-build-a-business-on-your-friends).

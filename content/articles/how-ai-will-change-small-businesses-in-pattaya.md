@@ -28,3 +28,5 @@ Start simple. Just chat with ChatGPT or Claude, try their voice mode, and use th
 For what this means for young people starting out, read [why Gen Z is angry](/articles/why-gen-z-is-angry). And not everything should be automated: read [why I won't put digital ordering screens in my restaurants](/articles/why-i-wont-put-digital-screens-in-my-restaurants).
 
 Next in this series: [the biggest mistakes people make with AI](/articles/biggest-mistakes-people-make-with-ai) and [AI for property agents](/articles/ai-for-property-agents-in-pattaya). And for the people side, [getting my staff to use AI](/articles/getting-my-staff-to-use-ai).
+
+More in [some businesses won't survive the next five years because of AI](/articles/some-businesses-wont-survive-the-next-five-years-because-of-ai).

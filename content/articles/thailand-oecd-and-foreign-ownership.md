@@ -44,3 +44,5 @@ Many would argue the opposite. Supporters of full liberalisation say open owners
 The OECD bid is a chance to make the rules clearer and fairer. I'd like to see that happen, but not through a blanket free-for-all. Reward the foreigners who commit to Thailand, and keep some of the protection that's served the country well.
 
 See also: [my predictions for what the OECD bid will change](/articles/my-predictions-thailands-oecd-bid) and [nominee companies in Thailand](/articles/nominee-companies-in-thailand).
+
+For how big Thai groups fit into the picture, read [how dominant is CP in Thailand?](/articles/how-dominant-is-cp-in-thailand).

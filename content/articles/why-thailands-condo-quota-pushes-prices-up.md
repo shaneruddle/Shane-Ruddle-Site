@@ -38,3 +38,5 @@ Supporters of the quota argue it protects Thai buyers in places like Bangkok, wh
 A rule meant to keep prices down is, in Pattaya at least, pushing foreign prices up and leaving Thai units empty. It's time to look at the quota again.
 
 See also: [foreign ownership, 99-year leases and the condo quota](/articles/foreign-ownership-99-year-leases-and-condo-quota) and [buying a condo in Pattaya](/articles/buying-a-condo-in-pattaya).
+
+If you'd rather own a house, read why I think [Thailand should let foreigners own villas the way they own condos](/articles/a-49-percent-quota-for-villas).

@@ -55,3 +55,5 @@ If renting doesn't make financial sense for you and you decide to buy, buy new. 
 For more, read [scooter or car in Pattaya](/articles/scooter-or-car-in-pattaya) and [driving in Pattaya](/articles/driving-in-pattaya). For a long-term rental in the low season, contact [Pattaya Rent a Car](https://pattayarentacar.com).
 
 For what a car costs to keep on the road, read [what it really costs to run a car in Thailand](/articles/running-costs-of-a-car-in-thailand).
+
+More in [why we keep our rental cars longer than you'd expect](/articles/why-we-keep-our-rental-cars-longer).

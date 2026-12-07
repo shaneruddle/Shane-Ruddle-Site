@@ -44,3 +44,5 @@ Thailand still attracts millions more visitors overall. Some of Vietnam's growth
 Thailand has had it easy for a long time. Vietnam is cheaper, easier to get into and keen to welcome visitors. Thailand needs to compete, and that starts with making people feel welcome.
 
 See also: [Thailand vs Vietnam](/articles/thailand-vs-vietnam) and [Thailand's tourism numbers aren't the whole story](/articles/thailands-tourism-numbers-arent-the-whole-story-safety-is).
+
+For the business side, read [from tourist to business owner: Japan and Vietnam make it easier than Thailand](/articles/japan-and-vietnam-make-it-easier-than-thailand).

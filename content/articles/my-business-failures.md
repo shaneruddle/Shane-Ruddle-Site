@@ -66,3 +66,5 @@ Lakeside hasn't failed, but it's been a difficult one, and it shows that even af
 Every one of these taught me something I still use today. If you're starting out, don't be put off by the idea of failing. Do your numbers, keep some money back for the big bill you didn't see coming, and keep an eye on how things are changing around you.
 
 See also: [what selling 12 businesses in Pattaya taught me](/articles/what-selling-12-businesses-in-pattaya-taught-me) and [just because the numbers work doesn't mean you should do it](/articles/just-because-the-numbers-work).
+
+More in [the feng shui question that changed how I see business](/articles/the-feng-shui-question).

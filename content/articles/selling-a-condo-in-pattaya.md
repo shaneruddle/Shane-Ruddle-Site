@@ -44,3 +44,5 @@ Don't reply too quickly. Think about your financial position, and think about op
 Say your condo is priced at ฿10 million and someone offers ฿9 million. We think you could get the full ฿10 million, but it might take a year. Accept now and you're ฿1 million below your asking price, but you have ฿9 million to use for that year, instead of maybe ฿10 million a year from now. Think about what you could do with that money if you sell at a discount.
 
 If you're on the other side, read my guide to [buying a condo in Pattaya](/articles/buying-a-condo-in-pattaya), or for letting instead, [renting a condo in Pattaya](/articles/renting-a-condo-in-pattaya). For where prices are heading, see [the Pattaya property market right now](/articles/pattaya-property-market). For a valuation, contact [Alan Bolton Property Consultants](https://pattaya-property.net) or [East Coast Real Estate](https://thaiproperty.com).
+
+More in [why sellers don't go back to the agent they bought through](/articles/why-sellers-dont-go-back-to-their-agent).

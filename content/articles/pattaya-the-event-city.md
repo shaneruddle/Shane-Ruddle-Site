@@ -44,3 +44,5 @@ Big events bring traffic, noise and pressure on roads and services, and resident
 Events won't fill every restaurant and bar in Pattaya for the weekend they're on. But they change how the world sees the city and bring in people who might come back. I think it's a good strategy, and I'd keep investing in it.
 
 See also: [Songkran in Pattaya](/articles/songkran-in-pattaya), [golf in Pattaya](/articles/golf-in-pattaya) and [where Pattaya is heading](/articles/where-pattaya-is-heading).
+
+More in [why I skipped Loy Krathong this year](/articles/why-i-skipped-loy-krathong-this-year).

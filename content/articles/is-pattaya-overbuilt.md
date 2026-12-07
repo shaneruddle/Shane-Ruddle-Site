@@ -28,3 +28,5 @@ When one group of buyers fades, another seems to appear. After the war in Ukrain
 And even when buyers visit less than they planned, they rarely sell. Owning a place in another country sits well with people, even if it stays empty eleven months of the year.
 
 For the best-known unfinished building in town, read [what the Waterfront condo teaches off-plan buyers](/articles/what-the-waterfront-condo-teaches-off-plan-buyers).
+
+More in [Pattaya keeps building, even when the old ones sit empty](/articles/pattaya-keeps-building).

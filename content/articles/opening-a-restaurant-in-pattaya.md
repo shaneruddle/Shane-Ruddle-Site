@@ -34,3 +34,5 @@ To be fair, a lot of the staff we employ in Pattaya are young, and young people 
 ## My one tip: location
 
 Location, location, location. It matters less than it used to, because it's so easy to get around Pattaya on a motorbike, but it still makes a difference. If your location isn't great, make sure you have parking.
+
+More in [why most restaurants fail: they budget to open, not to survive](/articles/why-most-restaurants-fail).

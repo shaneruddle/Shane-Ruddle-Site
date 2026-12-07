@@ -36,3 +36,5 @@ You don't see them nearly as much as you used to. The days of stalls everywhere 
 Enjoy the malls and the night market for what they are, a few hours out, but don't plan a trip around shopping. Spend the money on the food, the beaches and the day trips instead.
 
 For more, read [things to do in Pattaya](/articles/things-to-do-in-pattaya), [is Pattaya expensive?](/articles/is-pattaya-expensive) and [getting around Pattaya](/articles/getting-around-pattaya). And if your feet need a break after the markets, here's why I've become a convert to [the ฿60 massage chairs in the malls](/articles/are-massage-chairs-a-risk-to-thailands-masseuses).
+
+Notice how many of those shops belong to one group? Read [a 7-Eleven on every corner: how dominant is CP in Thailand?](/articles/how-dominant-is-cp-in-thailand).

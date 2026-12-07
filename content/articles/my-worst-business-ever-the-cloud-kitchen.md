@@ -48,3 +48,5 @@ And I wasn't the only one. Around the world, cloud kitchens were meant to be the
 - **Don't build a business on a temporary boom.** Delivery during COVID wasn't normal, and it didn't last.
 
 The idea still appeals to me. But a great idea and a great business aren't the same thing.
+
+More in [sometimes you're better off sticking to what you know](/articles/sometimes-youre-better-off-sticking-to-what-you-know).

@@ -28,3 +28,5 @@ It's tied up with family, too. When you're unwell, you may get better care back 
 If you're planning to retire here, the money side is more flexible than people think, because you can always move somewhere cheaper. Health is what to plan for. Get the best health insurance you can afford, understand exactly what it covers and its limits, and have a plan for what you'd do if something serious happened. My [move to Thailand planner](/move-to-thailand) puts the visa, area and budget together in one place.
 
 Even the ones who leave Thailand altogether usually return. More in [why everyone who leaves Thailand comes back](/articles/why-everyone-who-leaves-thailand-comes-back).
+
+More in [why so many people who leave Pattaya end up coming back](/articles/why-people-who-leave-pattaya-come-back).

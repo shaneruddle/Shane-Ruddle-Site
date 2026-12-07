@@ -36,3 +36,5 @@ Now I think about it, it isn't just Pattaya Rent a Car. The customers we most li
 My guess is that they know what it takes. They know what it's like to deal with the public, to pay staff and to keep the lights on. So they're patient, they're fair, and they want you to succeed. If you run a business, it's worth remembering that the next time you're on the other side of the counter. More in [how I run seven businesses](/articles/how-i-run-seven-businesses).
 
 The opposite is the customer who name-drops me for a discount. More in [real friends don't ask for a discount](/articles/real-friends-dont-ask-for-a-discount).
+
+More in [you can't build a business on your friends](/articles/you-cant-build-a-business-on-your-friends).

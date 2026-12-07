@@ -64,3 +64,5 @@ If you're thinking of starting or buying a business in Pattaya, read [what I tel
 If you're working for someone else and want to make the same jump, read [from employee to owner: it doesn't happen overnight](/articles/from-employee-to-owner).
 
 Want more stories like this? [Join my newsletter](/newsletter).
+
+The full story of the Job Centre is in [how a sign in the window led me to start Pattaya Job Centre](/articles/how-i-started-pattaya-job-centre).

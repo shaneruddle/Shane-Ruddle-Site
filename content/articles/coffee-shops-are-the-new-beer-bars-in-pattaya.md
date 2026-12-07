@@ -38,3 +38,5 @@ A generic coffee shop is very competitive, and there's a good chance it will fai
 The beer bar was the easy way into business in Pattaya. The coffee shop is the new version, but it's only worth doing if you give people a reason to choose yours.
 
 See also: [why the restaurant business is the toughest](/articles/why-the-restaurant-business-is-the-toughest) and [setting up a business in Pattaya](/articles/setting-up-a-business-in-pattaya). Before you sign a lease, run your idea through my [business reality check](/business-in-pattaya).
+
+More in [running a bar when you can't advertise a drink](/articles/running-a-bar-when-you-cant-advertise-a-drink).

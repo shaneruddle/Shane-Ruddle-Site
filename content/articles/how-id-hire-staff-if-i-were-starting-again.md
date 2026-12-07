@@ -36,3 +36,5 @@ This is something I'm still telling my managers today: take recruitment more ser
 Hiring is one of the most important things you do in a business, and one of the easiest to rush. Slow down, have a process, and train people properly. It's far cheaper than hiring the wrong person.
 
 See also: [hiring and firing in Pattaya](/articles/hiring-and-firing-in-pattaya) and [staff stealing in Pattaya](/articles/staff-stealing-in-pattaya).
+
+More in [why the worst employees are often the best at interviews](/articles/why-the-worst-employees-are-often-the-best-at-interviews).

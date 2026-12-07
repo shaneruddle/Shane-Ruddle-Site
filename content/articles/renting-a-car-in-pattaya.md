@@ -40,3 +40,5 @@ Go to a reputable company. It's a no-brainer. I don't understand why anyone woul
 If you'd like a car, [Pattaya Rent a Car](https://pattayarentacar.com) can help. For more, read [driving in Pattaya](/articles/driving-in-pattaya), [buying vs renting a car in Thailand](/articles/buying-vs-renting-a-car-in-thailand) and [the best day trips from Pattaya](/articles/best-day-trips-from-pattaya).
 
 On why we sometimes turn customers away, read [first impressions work both ways](/articles/first-impressions-work-both-ways).
+
+More in [why a refund is sometimes the best option](/articles/why-a-refund-is-sometimes-the-best-option) and [why we keep our rental cars longer than you'd expect](/articles/why-we-keep-our-rental-cars-longer).

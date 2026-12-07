@@ -36,3 +36,5 @@ Be open to making friends, and put yourself in as many circles as possible. Get 
 When you get there, be open. The best thing is that we all have something in common: we all live in Thailand. Everyone has a story to tell and a story to listen to, so you'll always find common ground.
 
 For more, read [staying fit in Pattaya](/articles/staying-fit-in-pattaya), [retiring in Pattaya](/articles/retiring-in-pattaya) and [Pattaya for digital nomads](/articles/pattaya-for-digital-nomads). For the people worth finding, read [what I admire about some expats](/articles/what-i-admire-about-some-expats), and for where not to look, [why Pattaya expat Facebook groups are so toxic](/articles/why-pattaya-expat-facebook-groups-are-so-toxic). Sport is the easy way in: read [how a monthly golf day built my business network](/articles/how-a-monthly-golf-day-built-my-business-network) and [where to run in Pattaya](/articles/running-is-booming-in-thailand).
+
+Padel has become one of the easiest ways in: read [Pattaya's padel boom](/articles/pattayas-padel-boom). And on going deeper, read [why deep friendships with Thais take time](/articles/why-deep-friendships-with-thais-take-time).

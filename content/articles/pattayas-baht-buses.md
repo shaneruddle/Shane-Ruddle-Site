@@ -38,3 +38,5 @@ Almost anything other cities do would be better: trams, big electric buses, a ho
 The baht buses do a lot of things well. They're about the cheapest way to get around any tourist city I know, and for many locals and visitors on a budget they're essential. Thousands of drivers make their living from them, and any change would have to look after those families.
 
 It's also not the drivers' fault. They work within the system they've been given. Replacing it would take a lot of planning and money from the city, and plenty of people would argue the current system works well enough. I just think Pattaya, with its new beach road and walkways, deserves public transport to match. More in [if I were mayor of Pattaya](/articles/if-i-were-mayor-of-pattaya) and [Pattaya traffic](/articles/pattaya-traffic).
+
+For what I'd build instead of a monorail, read [Pattaya doesn't need a monorail. It needs Chiang Mai's tram](/articles/pattaya-needs-chiang-mais-tram).

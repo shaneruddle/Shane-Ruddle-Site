@@ -29,3 +29,5 @@ I still run, though not as much as I used to. I've done a lot of half marathons 
 You have to beat the heat. Either go early, around 6:30 to 7am, or in the evening, around 5:30 to 6pm. I prefer the evening. The atmosphere is much better.
 
 If you've been thinking about starting, now's a good time. You'll find plenty of company. And if team sport is more your thing, here's [playing football in Pattaya](/articles/playing-football-in-pattaya).
+
+It isn't just running: read [Pattaya's padel boom: from one venue to five in a year](/articles/pattayas-padel-boom).
