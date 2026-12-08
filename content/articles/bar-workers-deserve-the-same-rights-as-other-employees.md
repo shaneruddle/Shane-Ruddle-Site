@@ -1,7 +1,7 @@
 ---
 title: "Bar Workers Deserve the Same Rights as Other Employees"
 description: "Why women in Pattaya's bar scene fall outside Thai labour protection, why the industry should be recognised, and why safety at work matters most."
-category: Pattaya News
+category: Thailand News
 date: 2026-11-09
 ---
 

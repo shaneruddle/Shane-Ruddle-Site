@@ -1,7 +1,7 @@
 ---
 title: "Emergency Numbers in Thailand: What to Call, and Who Actually Turns Up"
 description: "Thailand's emergency numbers (191, 1669, 199 and 1155), who actually turns up after an accident in Pattaya, and which hospital they'll take you to."
-category: Pattaya News
+category: Thailand News
 date: 2026-11-30
 ---
 

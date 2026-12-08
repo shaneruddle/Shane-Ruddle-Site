@@ -1,7 +1,7 @@
 ---
 title: "Dual Pricing: Why a Work Permit Should Get You the Thai Price"
 description: "Dual pricing in Thailand goes well beyond the national parks. A Pattaya business owner on why the driving licence was the wrong test, and why a work permit should get long-term residents the Thai price."
-category: Pattaya News
+category: Thailand News
 date: 2026-11-24
 ---
 

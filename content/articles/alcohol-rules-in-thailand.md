@@ -1,7 +1,7 @@
 ---
 title: "Alcohol Rules in Thailand: A Restaurant Owner's View"
 description: "Thailand's alcohol rules from a Pattaya bar owner: the end of the afternoon sales ban, holiday and election-day bans, and how they really affect business."
-category: Pattaya News
+category: Thailand News
 date: 2026-11-07
 ---
 

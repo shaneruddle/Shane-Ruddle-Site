@@ -1,7 +1,7 @@
 ---
 title: "Disneyland in Chonburi? I'd Love to Be Proved Wrong"
 description: "The idea of a Disneyland in Chonburi is back. Why the Pattaya area would be the perfect location, why I don't think it will happen, and why I'd love to be proved wrong."
-category: Pattaya News
+category: Thailand News
 date: 2026-12-05
 ---
 

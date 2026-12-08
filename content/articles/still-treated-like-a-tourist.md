@@ -1,7 +1,7 @@
 ---
 title: "I've Paid Tax Here for Over 20 Years. I'm Still Treated Like a Tourist"
 description: "A Pattaya business owner on 90-day reports, annual work permits, re-entry permits and foreigner prices, and a couple of simple suggestions for treating long-term residents differently from tourists."
-category: Pattaya News
+category: Thailand News
 date: 2026-11-24
 ---
 

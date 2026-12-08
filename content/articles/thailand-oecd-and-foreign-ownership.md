@@ -1,7 +1,7 @@
 ---
 title: "Thailand and the OECD: Why This Foreign Business Owner Isn't Calling for 100% Ownership"
 description: "Thailand wants to join the OECD, and many foreigners hope that means owning their businesses outright. A Pattaya business owner explains why he doesn't mind the restrictions, and the middle ground he'd prefer."
-category: Pattaya News
+category: Thailand News
 date: 2026-11-24
 ---
 

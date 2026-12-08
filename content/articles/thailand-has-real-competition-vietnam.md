@@ -1,7 +1,7 @@
 ---
 title: "For the First Time in Years, Thailand Has Real Competition: Vietnam"
 description: "A Pattaya business owner on how Vietnam is catching Thailand for tourists, especially Russians, why visa chopping and changing hurts, why cost is the real reason, and what Thailand should do about it."
-category: Pattaya News
+category: Thailand News
 date: 2026-11-22
 ---
 

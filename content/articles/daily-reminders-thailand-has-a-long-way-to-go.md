@@ -1,7 +1,7 @@
 ---
 title: "Thailand Is Moving Forward, but There Are Daily Reminders of How Far It Has to Go"
 description: "Thailand is moving forward, but a child with no helmet on a crowded motorbike and rubbish left beside new bins are daily reminders that education still has to catch up."
-category: Pattaya News
+category: Thailand News
 date: 2026-12-05
 ---
 

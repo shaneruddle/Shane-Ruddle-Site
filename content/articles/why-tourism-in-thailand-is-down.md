@@ -2,7 +2,7 @@
 title: "Why Tourism in Thailand Is Down: A Pattaya Business Owner's View"
 seoTitle: "Why Tourism in Thailand Is Down: A Pattaya Owner's View"
 description: "Why tourism in Thailand is down: flights, costs, the strong baht, visa confusion, the tourist tax, cheaper neighbours, and what businesses should do."
-category: Pattaya News
+category: Thailand News
 date: 2026-11-07
 ---
 

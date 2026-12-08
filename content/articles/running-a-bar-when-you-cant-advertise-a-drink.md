@@ -1,7 +1,7 @@
 ---
 title: "Running a Bar When You Can't Advertise a Drink"
 description: "Thailand bans alcohol advertising, even a photo of a pint on social media. How that shapes running a bar, and why the end of the 54-year afternoon ban shows rules can change."
-category: Pattaya News
+category: Thailand News
 date: 2026-12-01
 ---
 

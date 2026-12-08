@@ -1,7 +1,7 @@
 ---
 title: "My Predictions: What Thailand's OECD Bid Will Change for Foreign Business Owners"
 description: "A Pattaya business owner's predictions for Thailand's OECD bid: easing starting in 2027, a Vietnam-style approach to foreign ownership, and his hope for 100% foreign-owned condos."
-category: Pattaya News
+category: Thailand News
 date: 2026-11-24
 ---
 

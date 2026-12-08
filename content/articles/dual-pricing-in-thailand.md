@@ -1,7 +1,7 @@
 ---
 title: "Dual Pricing in Thailand: Right Idea, Wrong Execution"
 description: "Dual pricing for foreigners in Thailand: why the idea is normal around the world, why the execution is a PR own goal, and the simple fix."
-category: Pattaya News
+category: Thailand News
 date: 2026-11-07
 ---
 

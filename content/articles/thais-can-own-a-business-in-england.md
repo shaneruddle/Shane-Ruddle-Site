@@ -1,7 +1,7 @@
 ---
 title: "Thais Can Own a Business in England. Why Can't the English Own One Here?"
 description: "A Pattaya business owner from England compares what a Thai can own in the UK with what a Brit can own in Thailand, why Americans get a better deal, and whether reciprocity is fair."
-category: Pattaya News
+category: Thailand News
 date: 2026-11-24
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "The Downsides of Living in Thailand (For Me)"
 description: "After more than 20 years in Thailand, a Pattaya business owner on the three things he genuinely misses about the UK: supermarket food variety, a break from the heat, and crisp fresh air."
-category: Pattaya News
+category: Thailand News
 date: 2026-11-27
 ---
 
