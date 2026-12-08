@@ -7,7 +7,7 @@ Each `<slug>.md` file here is published at `https://shaneruddle.com/articles/<sl
 ---
 title: Article title
 description: One or two sentences for Google and social previews (max ~155 characters).
-category: Car Rental   # My Advice | Property | Car Rental | Pattaya News
+category: Car Rental   # My Advice | Property | Car Rental | Golf | Pattaya News | Thailand News
 date: 2026-10-19
 image: /images/articles/example.webp   # optional
 draft: true                            # optional; hides the article
