@@ -31,6 +31,28 @@ The hurdle in Japan is the visa, and it has got tougher. Since October 2025, the
 
 So Japan isn't easy, but the route is clear: meet the conditions, and the business is entirely yours.
 
+## How Thailand compares across Asia
+
+Japan and Vietnam aren't the only ones. Here's how 11 countries in East and Southeast Asia compare on the four things foreigners ask me about most: owning a company outright, buying land for a house, permanent residency and citizenship.
+
+![Infographic comparing ownership and citizenship rights for foreigners across 11 Asian countries as of December 2026. 100% company ownership is a yes everywhere except Thailand, where it is restricted. Buying residential land is a yes in Japan; restricted in South Korea, Taiwan, Singapore and Malaysia; difficult in Thailand; and no in China, the Philippines, Indonesia, Cambodia and Vietnam. Permanent residency is a yes in Japan, South Korea, Taiwan, Singapore and Indonesia, restricted in China, and difficult in Malaysia, the Philippines, Thailand, Cambodia and Vietnam. Citizenship by naturalisation is difficult in all 11 countries.](/images/articles/asia-foreigner-ownership-citizenship-rights.webp "Foreign ownership and citizenship rights across Asia, December 2026. Yes = established and relatively accessible. Restricted = available with specific limits. Difficult = legally possible but with significant barriers. No = no generally available legal route.")
+
+| Country | 100% company ownership | Buy residential land | Permanent residency | Citizenship (naturalisation) |
+|---|---|---|---|---|
+| Japan | Yes | Yes | Yes | Difficult |
+| South Korea | Yes | Restricted | Yes | Difficult |
+| Taiwan | Yes | Restricted | Yes | Difficult |
+| China | Yes | No | Restricted | Difficult |
+| Singapore | Yes | Restricted | Yes | Difficult |
+| Malaysia | Yes | Restricted | Difficult | Difficult |
+| Philippines | Yes | No | Difficult | Difficult |
+| Indonesia | Yes | No | Yes | Difficult |
+| Thailand | Restricted | Difficult | Difficult | Difficult |
+| Cambodia | Yes | No | Difficult | Difficult |
+| Vietnam | Yes | No | Difficult | Difficult |
+
+Thailand is the only country on the list where a foreigner can't simply own 100% of an ordinary company. Land here means freehold land for a house, not a condo, and "company" means 100% foreign ownership where it's allowed: every country still restricts some sectors. Rules can change and vary by nationality, investment level and location.
+
 ## Why it matters for Thailand
 
 Thailand has a lot going for it: the lifestyle, the cost of living compared with Japan, and an English-friendly business environment. But a tourist who falls in love with a place and wants to build a life there will eventually look at what it takes to start a business. Vietnam lets them own it outright. Japan gives them a clear, if demanding, path. Thailand asks them to find a Thai majority partner.
