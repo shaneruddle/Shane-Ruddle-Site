@@ -17,6 +17,33 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="Reminders" />
     <style>html,body{background:#F9F8F6;margin:0}</style>
+    <script>
+      // Crash-loop breaker. Each open counts up here and src/inbox-main.tsx resets the count once Reminders has run
+      // for 8 seconds. If the last 2 opens never got that far (iPhone: "A problem repeatedly occurred"), this phone's
+      // stored copies are cleared before anything else loads, so the app starts clean from the server instead of
+      // needing to be deleted and re-added. Unsent captures keep their words; a photo is only dropped if the queue is huge.
+      (function () {
+        try {
+          var ls = window.localStorage, n = Number(ls.getItem('inbox_boot')) || 0;
+          if (n >= 2) {
+            ls.removeItem('inbox_snapshot_v1');
+            var out = ls.getItem('inbox_outbox_v1') || '';
+            if (out.length > 1500000) {
+              try {
+                var list = JSON.parse(out);
+                list.forEach(function (p) { if (p.photo) { delete p.photo; p.raw = (p.raw ? p.raw + ' ' : '') + '(photo could not be kept)'; } });
+                ls.setItem('inbox_outbox_v1', JSON.stringify(list));
+              } catch (e) { ls.removeItem('inbox_outbox_v1'); }
+            }
+            if (navigator.serviceWorker) navigator.serviceWorker.getRegistrations().then(function (r) { r.forEach(function (x) { x.unregister(); }); }).catch(function () {});
+            if (window.caches) caches.keys().then(function (k) { k.forEach(function (c) { caches.delete(c); }); }).catch(function () {});
+            ls.setItem('inbox_recovered', String(Date.now()));
+            n = 0;
+          }
+          ls.setItem('inbox_boot', String(n + 1));
+        } catch (e) { /* storage blocked: carry on */ }
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>

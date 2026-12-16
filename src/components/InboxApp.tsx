@@ -46,8 +46,11 @@ const writeOutbox = (p: Pending[]) => localStorage.setItem(OUTBOX_KEY, JSON.stri
 // Last copy of the reminders that came from the server, kept in localStorage (not IndexedDB, which jammed Safari:
 // see src/firebase.ts). Reminders draws from it straight away, so a slow or stuck connection after the iPhone app
 // wakes up no longer leaves Shane on a spinner. Saves still go through the server, so nothing old can be written back.
+// Kept small (done/archived items older than 2 weeks left out, 1MB cap): a big copy read and rewritten on every
+// change is the likeliest reason the iPhone app's page ran out of memory and crash-looped (19 Nov, 16 Dec 2026).
 const SNAPSHOT_KEY = 'inbox_snapshot_v1';
-const SNAPSHOT_MAX = 2_500_000;
+const SNAPSHOT_MAX = 1_000_000;
+const SNAPSHOT_DONE_DAYS = 14;
 const isTs = (v: unknown): v is { seconds: number; nanoseconds: number } => !!v && typeof v === 'object' && typeof (v as { seconds?: unknown }).seconds === 'number' && typeof (v as { nanoseconds?: unknown }).nanoseconds === 'number' && Object.keys(v).every(k => k === 'seconds' || k === 'nanoseconds' || k === 'type');
 const readSnapshot = (): { items: Item[]; areas: Area[] } | null => {
   try {
@@ -59,7 +62,9 @@ const readSnapshot = (): { items: Item[]; areas: Area[] } | null => {
 };
 const writeSnapshot = (items: Item[], areas: Area[]) => {
   try {
-    const raw = JSON.stringify({ items, areas, at: Date.now() });
+    const cutoff = Date.now() - SNAPSHOT_DONE_DAYS * 86_400_000;
+    const keep = items.filter(i => (i.status !== 'done' && i.status !== 'archived') || (i.completedAt?.toMillis?.() || i.updatedAt?.toMillis?.() || 0) > cutoff);
+    const raw = JSON.stringify({ items: keep, areas, at: Date.now() });
     if (raw.length > SNAPSHOT_MAX) localStorage.removeItem(SNAPSHOT_KEY);
     else localStorage.setItem(SNAPSHOT_KEY, raw);
   } catch { /* storage full: just open from the server next time */ }
@@ -203,7 +208,10 @@ export default function InboxApp({ onExit, onCircle, onPhotos, onEnquiries, onPo
     let kicks = 0;
     let kickTimer: ReturnType<typeof setTimeout> | undefined;
     const isSynced = () => got.items && got.areas;
-    const remember = () => { if (latest.items && latest.areas && isSynced()) writeSnapshot(latest.items, latest.areas); };
+    // Saved a few seconds after the last change (not on every keystroke's save), and when the app goes to the background.
+    let rememberTimer: ReturnType<typeof setTimeout> | undefined;
+    const rememberNow = () => { clearTimeout(rememberTimer); if (latest.items && latest.areas && isSynced()) writeSnapshot(latest.items, latest.areas); };
+    const remember = () => { clearTimeout(rememberTimer); rememberTimer = setTimeout(rememberNow, 4000); };
     const subscribe = () => {
       offItems = onSnapshot(collection(db, 'inbox_items'), snap => {
         // An empty "from cache" answer only means no signal yet: keep showing the phone's copy instead.
@@ -248,14 +256,17 @@ export default function InboxApp({ onExit, onCircle, onPhotos, onEnquiries, onPo
     const tick = setInterval(() => setClock({ day: bkkToday(), time: bkkNowTime() }), 30_000);
     const on = () => { setOnline(true); if (!isSynced()) { kicks = 0; kick(); } };
     const off = () => setOnline(false);
-    const back = () => { if (document.visibilityState === 'visible' && !isSynced()) { kicks = 0; watch(1500); } };
+    const back = () => {
+      if (document.visibilityState === 'hidden') { if (rememberTimer) rememberNow(); return; }
+      if (!isSynced()) { kicks = 0; watch(1500); }
+    };
     window.addEventListener('online', on);
     window.addEventListener('offline', off);
     document.addEventListener('visibilitychange', back);
     window.addEventListener('pageshow', back);
     return () => {
       stopped = true;
-      offItems(); offAreas(); clearInterval(tick); clearTimeout(slowTimer); clearTimeout(kickTimer);
+      offItems(); offAreas(); clearInterval(tick); clearTimeout(slowTimer); clearTimeout(kickTimer); clearTimeout(rememberTimer);
       window.removeEventListener('online', on); window.removeEventListener('offline', off);
       document.removeEventListener('visibilitychange', back); window.removeEventListener('pageshow', back);
     };

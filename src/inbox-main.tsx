@@ -24,6 +24,9 @@ async function openFullSite(url?: string) {
   root.render(<StrictMode><App /></StrictMode>);
 }
 
+// This open got going: reset the crash-loop counter that inbox.html keeps (see the script there).
+setTimeout(() => { try { localStorage.removeItem('inbox_boot'); } catch { /* ignore */ } }, 8000);
+
 // Keep Reminders' files on the phone so the next open doesn't wait for the network.
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => { navigator.serviceWorker.register('/inbox-sw.js', { scope: '/inbox' }).catch(() => {}); });
