@@ -25,7 +25,7 @@ Rain turns Pattaya's roads into something else. They get slippery, visibility dr
 
 ## My advice: don't rent a motorbike
 
-I'll be upfront. Pattaya Rent a Car also rents out motorbikes, through Pattaya Rent a Bike. Even so, my personal advice is not to rent one.
+I'll be upfront. Pattaya Rent a Car also [rents out motorbikes](/articles/renting-a-motorbike-in-pattaya), through Pattaya Rent a Bike. Even so, my personal advice is not to rent one.
 
 We try not to rent bikes to people with little or no experience, but it isn't always easy. We have to take people's word when we ask, and not everyone is honest about it.
 
